@@ -1,5 +1,3 @@
-james genova
-
-richard garganta
-
-joefred alvior
+JAMES GENOVA
+JOEFRED ALVIOR
+RICHARD ACABO GARGANTA
